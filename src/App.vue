@@ -12,6 +12,13 @@
           v1 · 분석형
         </router-link>
         <router-link
+          to="/v1c"
+          class="px-3 py-1 rounded-md text-xs font-medium transition-colors"
+          :class="route.path === '/v1c' ? 'bg-blue-600 text-white' : 'text-gray-500 hover:bg-gray-100'"
+        >
+          v1 · 색통일
+        </router-link>
+        <router-link
           to="/v2"
           class="px-3 py-1 rounded-md text-xs font-medium transition-colors"
           :class="route.path === '/v2' ? 'bg-slate-800 text-white' : 'text-gray-500 hover:bg-gray-100'"
