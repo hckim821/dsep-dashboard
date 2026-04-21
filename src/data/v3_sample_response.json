@@ -1,0 +1,234 @@
+{
+  "_comment": "백엔드 API 응답 샘플 — v3 대시보드 기준. 필터 조건(dateFrom/dateTo/company/user)을 쿼리로 전달하면 이 shape으로 반환.",
+  "meta": {
+    "dateFrom": "2026-03-23",
+    "dateTo": "2026-04-21",
+    "company": "all",
+    "user": "all",
+    "generatedAt": "2026-04-21T14:30:00.000Z"
+  },
+
+  "kpis": {
+    "totalUsers": 48,
+    "approvedUsers": 39,
+    "approvalRate": 81.25,
+    "totalBytes": 412876800,
+    "avgFileSize": 2293760,
+    "uploadsToday": 7,
+    "downloadsToday": 11,
+    "uploads7d": 42,
+    "downloads7d": 61,
+    "uploadsDeltaPct": 12.5,
+    "downloadsDeltaPct": -4.7,
+    "uploadSpark": [2, 1, 3, 4, 2, 5, 3, 6, 2, 4, 3, 5, 4, 7],
+    "downloadSpark": [3, 2, 5, 6, 4, 7, 5, 8, 4, 6, 5, 9, 7, 11]
+  },
+
+  "dailyUsage": [
+    { "date": "03/23", "uploads": 4,  "downloads": 7  },
+    { "date": "03/24", "uploads": 6,  "downloads": 9  },
+    { "date": "03/25", "uploads": 3,  "downloads": 5  },
+    { "date": "03/26", "uploads": 2,  "downloads": 3  },
+    { "date": "03/27", "uploads": 5,  "downloads": 8  },
+    { "date": "03/28", "uploads": 7,  "downloads": 11 },
+    { "date": "03/29", "uploads": 1,  "downloads": 2  },
+    { "date": "03/30", "uploads": 0,  "downloads": 1  },
+    { "date": "03/31", "uploads": 6,  "downloads": 10 },
+    { "date": "04/01", "uploads": 8,  "downloads": 13 },
+    { "date": "04/02", "uploads": 5,  "downloads": 7  },
+    { "date": "04/03", "uploads": 4,  "downloads": 6  },
+    { "date": "04/04", "uploads": 3,  "downloads": 5  },
+    { "date": "04/05", "uploads": 1,  "downloads": 2  },
+    { "date": "04/06", "uploads": 0,  "downloads": 0  },
+    { "date": "04/07", "uploads": 7,  "downloads": 10 },
+    { "date": "04/08", "uploads": 9,  "downloads": 14 },
+    { "date": "04/09", "uploads": 6,  "downloads": 9  },
+    { "date": "04/10", "uploads": 5,  "downloads": 8  },
+    { "date": "04/11", "uploads": 4,  "downloads": 6  },
+    { "date": "04/12", "uploads": 2,  "downloads": 3  },
+    { "date": "04/13", "uploads": 1,  "downloads": 1  },
+    { "date": "04/14", "uploads": 8,  "downloads": 12 },
+    { "date": "04/15", "uploads": 10, "downloads": 16 },
+    { "date": "04/16", "uploads": 7,  "downloads": 11 },
+    { "date": "04/17", "uploads": 5,  "downloads": 8  },
+    { "date": "04/18", "uploads": 4,  "downloads": 7  },
+    { "date": "04/19", "uploads": 2,  "downloads": 4  },
+    { "date": "04/20", "uploads": 5,  "downloads": 9  },
+    { "date": "04/21", "uploads": 7,  "downloads": 11 }
+  ],
+
+  "topUploaders": [
+    { "label": "사용자3",  "sub": "삼성전자",    "value": 24 },
+    { "label": "사용자11", "sub": "SK하이닉스",  "value": 19 },
+    { "label": "사용자7",  "sub": "LG화학",      "value": 15 },
+    { "label": "사용자18", "sub": "현대모비스",  "value": 13 },
+    { "label": "사용자2",  "sub": "포스코",      "value": 11 },
+    { "label": "사용자25", "sub": "KT",          "value": 9  },
+    { "label": "사용자14", "sub": "GS칼텍스",    "value": 8  },
+    { "label": "사용자9",  "sub": "삼성전자",    "value": 7  },
+    { "label": "사용자31", "sub": "CJ제일제당",  "value": 6  },
+    { "label": "사용자6",  "sub": "롯데케미칼",  "value": 5  }
+  ],
+
+  "companyReceived": [
+    { "label": "현대모비스",  "value": 48 },
+    { "label": "SK하이닉스",  "value": 41 },
+    { "label": "삼성전자",    "value": 37 },
+    { "label": "LG화학",      "value": 31 },
+    { "label": "포스코",      "value": 26 },
+    { "label": "KT",          "value": 22 },
+    { "label": "GS칼텍스",    "value": 18 },
+    { "label": "CJ제일제당",  "value": 14 },
+    { "label": "롯데케미칼",  "value": 11 },
+    { "label": "두산에너빌리티", "value": 7 }
+  ],
+
+  "companyUploaded": [
+    { "label": "삼성전자",    "value": 54 },
+    { "label": "LG화학",      "value": 39 },
+    { "label": "SK하이닉스",  "value": 33 },
+    { "label": "포스코",      "value": 27 },
+    { "label": "현대모비스",  "value": 21 },
+    { "label": "KT",          "value": 16 },
+    { "label": "GS칼텍스",    "value": 13 },
+    { "label": "CJ제일제당",  "value": 10 },
+    { "label": "롯데케미칼",  "value": 7  },
+    { "label": "두산에너빌리티", "value": 4 }
+  ],
+
+  "purposeBreakdown": [
+    { "label": "업무 공유", "value": 89 },
+    { "label": "검토",      "value": 54 },
+    { "label": "계약",      "value": 48 },
+    { "label": "외부 전달", "value": 37 },
+    { "label": "백업",      "value": 21 },
+    { "label": "기타",      "value": 13 }
+  ],
+
+  "recentActivity": [
+    {
+      "type": "upload",
+      "time": "2026-04-21T14:12:00.000Z",
+      "name": "사용자3",
+      "company": "삼성전자",
+      "fileName": "계약서_최종본.docx",
+      "fileSize": 1572864,
+      "recipientName": "",
+      "recipientCompany": "",
+      "purpose": ""
+    },
+    {
+      "type": "download",
+      "time": "2026-04-21T13:55:00.000Z",
+      "name": "사용자11",
+      "company": "SK하이닉스",
+      "fileName": "부품스펙_A형.xlsx",
+      "fileSize": 3145728,
+      "recipientName": "사용자18",
+      "recipientCompany": "현대모비스",
+      "purpose": "업무 공유"
+    },
+    {
+      "type": "download",
+      "time": "2026-04-21T13:40:00.000Z",
+      "name": "사용자7",
+      "company": "LG화학",
+      "fileName": "품질검사결과.pdf",
+      "fileSize": 2097152,
+      "recipientName": "사용자25",
+      "recipientCompany": "KT",
+      "purpose": "검토"
+    },
+    {
+      "type": "upload",
+      "time": "2026-04-21T13:21:00.000Z",
+      "name": "사용자18",
+      "company": "현대모비스",
+      "fileName": "납품명세서_12월.xlsx",
+      "fileSize": 819200,
+      "recipientName": "",
+      "recipientCompany": "",
+      "purpose": ""
+    },
+    {
+      "type": "download",
+      "time": "2026-04-21T12:58:00.000Z",
+      "name": "사용자2",
+      "company": "포스코",
+      "fileName": "원가분석표_2024.xlsx",
+      "fileSize": 4718592,
+      "recipientName": "사용자14",
+      "recipientCompany": "GS칼텍스",
+      "purpose": "계약"
+    },
+    {
+      "type": "upload",
+      "time": "2026-04-21T11:47:00.000Z",
+      "name": "사용자11",
+      "company": "SK하이닉스",
+      "fileName": "시험성적서_배치001.pdf",
+      "fileSize": 6291456,
+      "recipientName": "",
+      "recipientCompany": "",
+      "purpose": ""
+    },
+    {
+      "type": "download",
+      "time": "2026-04-21T11:15:00.000Z",
+      "name": "사용자3",
+      "company": "삼성전자",
+      "fileName": "기술협약서.pdf",
+      "fileSize": 1048576,
+      "recipientName": "사용자9",
+      "recipientCompany": "삼성전자",
+      "purpose": "외부 전달"
+    },
+    {
+      "type": "upload",
+      "time": "2026-04-21T10:33:00.000Z",
+      "name": "사용자25",
+      "company": "KT",
+      "fileName": "프로세스매뉴얼_v3.pdf",
+      "fileSize": 9437184,
+      "recipientName": "",
+      "recipientCompany": "",
+      "purpose": ""
+    }
+  ],
+
+  "uploads": {
+    "total": 180,
+    "page": 1,
+    "pageSize": 10,
+    "items": [
+      { "id": "UP0001", "uploadedAt": "2026-04-21T14:12:00.000Z", "fileName": "계약서_최종본.docx",        "fileSizeBytes": 1572864,  "uploaderId": "U003", "uploaderName": "사용자3",  "uploaderCompany": "삼성전자"   },
+      { "id": "UP0002", "uploadedAt": "2026-04-21T13:21:00.000Z", "fileName": "납품명세서_12월.xlsx",      "fileSizeBytes": 819200,   "uploaderId": "U018", "uploaderName": "사용자18", "uploaderCompany": "현대모비스" },
+      { "id": "UP0003", "uploadedAt": "2026-04-21T11:47:00.000Z", "fileName": "시험성적서_배치001.pdf",    "fileSizeBytes": 6291456,  "uploaderId": "U011", "uploaderName": "사용자11", "uploaderCompany": "SK하이닉스" },
+      { "id": "UP0004", "uploadedAt": "2026-04-21T10:33:00.000Z", "fileName": "프로세스매뉴얼_v3.pdf",    "fileSizeBytes": 9437184,  "uploaderId": "U025", "uploaderName": "사용자25", "uploaderCompany": "KT"         },
+      { "id": "UP0005", "uploadedAt": "2026-04-21T09:15:00.000Z", "fileName": "BOM_리스트_최신.xlsx",     "fileSizeBytes": 2621440,  "uploaderId": "U007", "uploaderName": "사용자7",  "uploaderCompany": "LG화학"     },
+      { "id": "UP0006", "uploadedAt": "2026-04-21T08:44:00.000Z", "fileName": "2024_Q4_실적보고서.pdf",   "fileSizeBytes": 4194304,  "uploaderId": "U003", "uploaderName": "사용자3",  "uploaderCompany": "삼성전자"   },
+      { "id": "UP0007", "uploadedAt": "2026-04-20T17:30:00.000Z", "fileName": "안전점검체크리스트.xlsx",  "fileSizeBytes": 512000,   "uploaderId": "U014", "uploaderName": "사용자14", "uploaderCompany": "GS칼텍스"   },
+      { "id": "UP0008", "uploadedAt": "2026-04-20T16:12:00.000Z", "fileName": "설계도면_rev2.dwg",        "fileSizeBytes": 15728640, "uploaderId": "U011", "uploaderName": "사용자11", "uploaderCompany": "SK하이닉스" },
+      { "id": "UP0009", "uploadedAt": "2026-04-20T14:55:00.000Z", "fileName": "영업계획서_2025.pptx",    "fileSizeBytes": 7340032,  "uploaderId": "U002", "uploaderName": "사용자2",  "uploaderCompany": "포스코"     },
+      { "id": "UP0010", "uploadedAt": "2026-04-20T13:20:00.000Z", "fileName": "환경규제대응방안.docx",   "fileSizeBytes": 1048576,  "uploaderId": "U031", "uploaderName": "사용자31", "uploaderCompany": "CJ제일제당" }
+    ]
+  },
+
+  "downloads": {
+    "total": 262,
+    "page": 1,
+    "pageSize": 10,
+    "items": [
+      { "id": "DL0001", "downloadedAt": "2026-04-21T13:55:00.000Z", "fileName": "부품스펙_A형.xlsx",       "fileSizeBytes": 3145728,  "uploaderName": "사용자11", "uploaderCompany": "SK하이닉스", "recipientName": "사용자18", "recipientCompany": "현대모비스", "purpose": "업무 공유" },
+      { "id": "DL0002", "downloadedAt": "2026-04-21T13:40:00.000Z", "fileName": "품질검사결과.pdf",        "fileSizeBytes": 2097152,  "uploaderName": "사용자7",  "uploaderCompany": "LG화학",     "recipientName": "사용자25", "recipientCompany": "KT",          "purpose": "검토"      },
+      { "id": "DL0003", "downloadedAt": "2026-04-21T12:58:00.000Z", "fileName": "원가분석표_2024.xlsx",    "fileSizeBytes": 4718592,  "uploaderName": "사용자2",  "uploaderCompany": "포스코",     "recipientName": "사용자14", "recipientCompany": "GS칼텍스",   "purpose": "계약"      },
+      { "id": "DL0004", "downloadedAt": "2026-04-21T11:15:00.000Z", "fileName": "기술협약서.pdf",          "fileSizeBytes": 1048576,  "uploaderName": "사용자3",  "uploaderCompany": "삼성전자",   "recipientName": "사용자9",  "recipientCompany": "삼성전자",   "purpose": "외부 전달" },
+      { "id": "DL0005", "downloadedAt": "2026-04-21T10:05:00.000Z", "fileName": "납품명세서_12월.xlsx",    "fileSizeBytes": 819200,   "uploaderName": "사용자18", "uploaderCompany": "현대모비스", "recipientName": "사용자6",  "recipientCompany": "롯데케미칼", "purpose": "업무 공유" },
+      { "id": "DL0006", "downloadedAt": "2026-04-20T17:41:00.000Z", "fileName": "2024_Q4_실적보고서.pdf", "fileSizeBytes": 4194304,  "uploaderName": "사용자3",  "uploaderCompany": "삼성전자",   "recipientName": "사용자31", "recipientCompany": "CJ제일제당", "purpose": "검토"      },
+      { "id": "DL0007", "downloadedAt": "2026-04-20T16:30:00.000Z", "fileName": "계약서_최종본.docx",      "fileSizeBytes": 1572864,  "uploaderName": "사용자3",  "uploaderCompany": "삼성전자",   "recipientName": "사용자2",  "recipientCompany": "포스코",     "purpose": "계약"      },
+      { "id": "DL0008", "downloadedAt": "2026-04-20T15:10:00.000Z", "fileName": "설계도면_rev2.dwg",       "fileSizeBytes": 15728640, "uploaderName": "사용자11", "uploaderCompany": "SK하이닉스", "recipientName": "사용자18", "recipientCompany": "현대모비스", "purpose": "업무 공유" },
+      { "id": "DL0009", "downloadedAt": "2026-04-20T13:48:00.000Z", "fileName": "시험성적서_배치001.pdf",  "fileSizeBytes": 6291456,  "uploaderName": "사용자11", "uploaderCompany": "SK하이닉스", "recipientName": "사용자7",  "recipientCompany": "LG화학",     "purpose": "검토"      },
+      { "id": "DL0010", "downloadedAt": "2026-04-20T11:22:00.000Z", "fileName": "공정개선계획.pptx",       "fileSizeBytes": 5242880,  "uploaderName": "사용자14", "uploaderCompany": "GS칼텍스",   "recipientName": "사용자25", "recipientCompany": "KT",          "purpose": "백업"      }
+    ]
+  }
+}

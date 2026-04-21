@@ -25,6 +25,13 @@
         >
           v2 · 인사이트형
         </router-link>
+        <router-link
+          to="/v3"
+          class="px-3 py-1 rounded-md text-xs font-medium transition-colors"
+          :class="route.path === '/v3' ? 'bg-indigo-600 text-white' : 'text-gray-500 hover:bg-gray-100'"
+        >
+          v3 · 파일활동
+        </router-link>
       </div>
     </nav>
     <div class="pt-11">
