@@ -30,7 +30,7 @@ const option = computed(() => ({
       type: 'bar',
       data: [...props.data].reverse().map((d, i) => ({
         value: d.count,
-        itemStyle: { color: BLUE_SEQUENTIAL[i % BLUE_SEQUENTIAL.length], borderRadius: [0, 4, 4, 0] },
+        itemStyle: { color: BLUE_SEQUENTIAL[BLUE_SEQUENTIAL.length - 1 - i], borderRadius: [0, 4, 4, 0] },
       })),
       barMaxWidth: 20,
       label: { show: true, position: 'right', fontSize: 10, color: '#6b7280' },
